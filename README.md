@@ -16,6 +16,10 @@ Son proyectos personales o académicos; ninguno está en producción.
 
 Asistente de Instagram para una tienda ficticia, con n8n, ManyChat y un LLM. El modelo responde desde el catálogo, y el código revisa los precios antes de enviar la respuesta; si algo no cierra, deriva a una persona. El README separa lo que está probado de lo que no.
 
+### [WhatsApp Booking](https://github.com/MartinZ18/whatsapp-booking)
+
+API de reservas con seña (FastAPI, PostgreSQL, n8n). La base impide la doble reserva, los pagos de MercadoPago se verifican antes de confirmar y el asistente con LLM tiene permisos mínimos. Más de 300 pruebas; nunca corrió con cuentas reales de WhatsApp o MercadoPago.
+
 ### [Agente de búsqueda laboral](https://github.com/MartinZ18/agente-busqueda-laboral)
 
 Agente con LLM y servidor MCP que busca ofertas, las compara con un CV y explica cuáles encajan y qué falta. El servidor solo guarda el informe si cada URL salió de una búsqueda real. La relevancia medida pasó de 31 % a 82–86 % en las últimas tres corridas.
